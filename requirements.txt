@@ -1,0 +1,9 @@
+# Install with:  python -m pip install -r requirements.txt
+#
+# [default] also installs yt-dlp-ejs, the JavaScript challenge solver that
+# YouTube downloads now need, plus a few helper packages.
+#
+# The version is deliberately NOT pinned: YouTube changes every few weeks and
+# only the newest yt-dlp keeps up. Update with:
+#     python -m pip install -U -r requirements.txt
+yt-dlp[default]
